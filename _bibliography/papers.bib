@@ -2,6 +2,31 @@
 ---
 ---
 ---
+@article{zhao2026asyncsrbo,
+  title={Async-SRBO: Disagreement-Driven Asynchronous Self-Review Bayesian Optimization for Microarchitecture Design Space Exploration},
+  author={Zhao, Yiyang and Zhao, Xuyang and Wu, Zheng and Gao, Tianning and Zhu, Keren and Bi, Zhaori and Yan, Changhao and Zhou, Dian and Zeng, Xuan},
+  journal={IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems},
+  year={2026},
+  publisher={IEEE},
+  abbr={TCAD},
+  label={AI for EDA},
+  selected={false},
+  abstract={Highly configurable RISC-V cores can be tailored to different deployment scenarios, which makes design space exploration (DSE) increasingly important. DSE is an expensive optimization: the space is large and each candidate requires a time-consuming VLSI flow, so only a limited sample budget is affordable. Finding good designs under this budget raises two questions: what to optimize, and how to optimize. We present Async-SRBO to answer both. For what to optimize, prior methods rely on logic-level estimates that diverge from the physical implementation and mislead the search. We instead optimize on the iSpatial physically aware flow, which at acceptable cost makes the post-synthesis estimates closely match the final post-layout results. For how to optimize, current methods incur large surrogate-model errors and neglect design constraints. We address these with a teacher-student paradigm that reduces model error and a deep ensemble classifier that filters infeasible designs. To further improve efficiency, Async-SRBO evaluates designs in parallel and uses the teacher-student disagreement to schedule them asynchronously. Experiments on RISC-V BOOM and Rocket show that Async-SRBO attains the highest mean final hypervolume among all compared methods and reaches the 24 h hypervolume of the strongest parallel baseline with online speedups of 1.90x on BOOM and 1.86x on Rocket.}
+}
+
+@inproceedings{mai2026causally,
+  title={Causally-Grounded Generation: LLM-Based Analog Circuit Synthesis via Causal Hierarchy},
+  author={Mai, Wenjin and Zeng, Xuan and Bi, Zhaori},
+  booktitle={2026 International Symposium of Electronics Design Automation (ISEDA)},
+  pages={209--214},
+  year={2026},
+  organization={IEEE},
+  abbr={ISEDA},
+  label={AI for EDA},
+  selected={false},
+  abstract={Large Language Models (LLMs) show growing promise in electronic design automation, yet their application to analog circuit synthesis faces a fundamental gap: LLMs operate as associational models that capture statistical regularities from training data, while analog circuit behavior is governed by device physics and causal mechanisms that pattern matching alone cannot reliably predict. We propose Causally-Grounded Generation (CGG), a multi-agent pipeline organized along Pearl's causal hierarchy, a framework that stratifies reasoning from statistical association through intervention to counterfactual inference. To validate the framework, we apply CGG to specification-driven synthesis of analog circuits from academic publications, where the source papers provide ground-truth specifications for objective assessment. Without simulator grounding, pure LLM generation produces no functional circuit in any run. With the full CGG pipeline, across four benchmark circuits each tested with multiple independent runs, three of four circuits achieve 80% synthesis success rate. The results demonstrate that organizing the pipeline along the causal hierarchy effectively bridges the gap between statistical generation and physics-grounded circuit synthesis.}
+}
+
 @article{qin2026analogmaster,
   title={AnalogMaster: A Large Language Model-Based Framework for Automated Analog IC Design from Circuit Images to Layout},
   author={Qin, Xian-Rong and Zhang, Yong and Hu, Ying and Su, Tao and Bi, Zhaori and Xu, Ning and Jia, Bo-Wen},

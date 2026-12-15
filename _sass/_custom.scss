@@ -1,43 +1,64 @@
 /*******************************************************************************
- * _custom.scss — clay skin layer (imported last so it overrides the theme).
- * Black & white minimal theme in the spirit of the clay project page:
- * paper background, ink text, hairline rules, monospace label layer.
+ * _custom.scss — E-Scientific-Inks skin layer (imported last).
+ * E1 blue leads, E6 purple-black grounds the typography, and E2–E5 accent.
  ******************************************************************************/
 
 /* ---------------------------------------------------------------------------
- * 1. Palette — ink on paper, no chromatic accents.
+ * 1. Palette — E-Scientific-Inks with accessible light and dark variants.
  * ------------------------------------------------------------------------- */
 :root {
-  --ink: #111111;
-  --paper: #fafaf7;
-  --dim: #666666;
-  --hairline: rgba(17, 17, 17, 0.16);
+  --sci-e1: #0646DE;
+  --sci-e2: #F22B30;
+  --sci-e3: #009257;
+  --sci-e4: #FFD200;
+  --sci-e4-line: #704100;
+  --sci-e5: #ED84F0;
+  --sci-e5-line: #D75EC7;
+  --sci-e6: #100716;
+
+  --ink: var(--sci-e6);
+  --paper: #ffffff;
+  --dim: rgba(16, 7, 22, 0.66);
+  --hairline: rgba(16, 7, 22, 0.16);
   --mono: "SFMono-Regular", "Cascadia Mono", Consolas, "Courier New", monospace;
 
   --global-bg-color: var(--paper);
-  --global-theme-color: var(--ink);
-  --global-hover-color: #000000;
+  --global-text-color: var(--ink);
+  --global-theme-color: var(--sci-e1);
+  --global-hover-color: var(--sci-e4-line);
   --global-hover-text-color: var(--paper);
   --global-text-color-light: var(--dim);
+  --global-footer-bg-color: var(--paper);
+  --global-footer-text-color: var(--dim);
+  --global-footer-link-color: var(--sci-e1);
   --global-divider-color: var(--hairline);
-  --global-code-bg-color: rgba(17, 17, 17, 0.045);
+  --global-code-bg-color: rgba(6, 70, 222, 0.055);
   --global-card-bg-color: var(--paper);
 }
 
 html[data-theme='dark'] {
-  --ink: #fafaf7;
-  --paper: #161617;
-  --dim: #9aa0a6;
-  --hairline: rgba(250, 250, 247, 0.18);
+  --ink: #ffffff;
+  --paper: var(--sci-e6);
+  --dim: rgba(255, 255, 255, 0.7);
+  --hairline: rgba(237, 132, 240, 0.26);
 
   --global-bg-color: var(--paper);
-  --global-theme-color: var(--ink);
-  --global-hover-color: #ffffff;
-  --global-hover-text-color: #111111;
+  --global-text-color: var(--ink);
+  --global-theme-color: var(--sci-e5);
+  --global-hover-color: var(--sci-e4);
+  --global-hover-text-color: var(--sci-e6);
   --global-text-color-light: var(--dim);
+  --global-footer-bg-color: var(--paper);
+  --global-footer-text-color: var(--dim);
+  --global-footer-link-color: var(--sci-e5);
   --global-divider-color: var(--hairline);
-  --global-code-bg-color: rgba(250, 250, 247, 0.07);
-  --global-card-bg-color: var(--paper);
+  --global-code-bg-color: rgba(237, 132, 240, 0.09);
+  --global-card-bg-color: #1a0e23;
+}
+
+::selection {
+  background: var(--sci-e4);
+  color: var(--sci-e6);
 }
 
 /* ---------------------------------------------------------------------------
@@ -124,7 +145,7 @@ a {
 }
 
 /* ---------------------------------------------------------------------------
- * 5. Section headings — bold with a short ink rule underneath.
+ * 5. Section headings — bold with a short E-palette rule underneath.
  * ------------------------------------------------------------------------- */
 .post > article h2,
 .publications h2.label,
@@ -349,4 +370,71 @@ footer.sticky-bottom {
   font-family: var(--mono);
   font-size: 0.78rem;
   letter-spacing: 0.03em;
+}
+
+/* ---------------------------------------------------------------------------
+ * 11. E-Scientific-Inks accents — blue interaction, multicolor section marks.
+ * ------------------------------------------------------------------------- */
+.navbar .navbar-nav .nav-item.active > .nav-link {
+  color: var(--global-theme-color);
+  text-decoration-color: var(--global-theme-color);
+}
+
+.profile img {
+  border-color: var(--global-theme-color);
+}
+
+.post > article h2::after,
+.publications h2.label::after,
+.publications h2.year::after {
+  width: 64px;
+  background: linear-gradient(
+    90deg,
+    var(--global-theme-color) 0 45%,
+    var(--sci-e3) 45% 70%,
+    var(--sci-e5) 70% 100%
+  );
+}
+
+.publications ol.bibliography > li {
+  &:hover {
+    border-color: var(--global-theme-color);
+  }
+
+  .abbr abbr {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color) !important;
+  }
+
+  .abbr .award {
+    border-color: var(--sci-e2);
+    color: var(--ink) !important;
+  }
+
+  .links a.btn {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+
+    &:hover {
+      background-color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+      color: var(--global-hover-text-color);
+    }
+  }
+}
+
+.tag-filters .tag-btn {
+  border-color: var(--global-theme-color) !important;
+  color: var(--global-theme-color) !important;
+
+  &:hover,
+  &.active {
+    background-color: var(--global-theme-color) !important;
+    border-color: var(--global-theme-color) !important;
+    color: var(--global-hover-text-color) !important;
+  }
+}
+
+.projects .card:hover {
+  border-color: var(--global-theme-color) !important;
 }
