@@ -1462,4 +1462,107 @@ footer.sticky-bottom {
   border-color: var(--global-theme-color) !important;
 }
 
+/* ---------------------------------------------------------------------------
+ * 12. Homepage and research editorial layouts.
+ * ------------------------------------------------------------------------- */
+.home-hero {
+  margin-bottom: 1.75rem;
+  padding: 0.5rem 0 1.75rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.home-hero h2 {
+  margin: 0 0 1.5rem;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", "Songti SC", serif;
+  font-size: clamp(2.25rem, 5.2vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+.home-hero h2 em {
+  color: var(--global-theme-color);
+  font-weight: 400;
+}
+
+.home-hero-copy {
+  max-width: 760px;
+  color: var(--global-text-color);
+}
+
+.home-hero-copy p {
+  margin-bottom: 1rem;
+}
+
+.home-secondary {
+  color: var(--dim);
+  font-size: 0.92rem;
+}
+
+.home-secondary p {
+  color: inherit;
+}
+
+.research-headline {
+  font-family: Georgia, "Times New Roman", "Songti SC", serif;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  letter-spacing: -0.035em;
+}
+
+.research-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.5rem;
+}
+
+.research-column {
+  min-width: 0;
+}
+
+.research-column + .research-column {
+  border-left: 1px solid var(--global-divider-color);
+  padding-left: 2rem;
+}
+
+.research-column h2 {
+  margin: 1.75rem 0 1rem;
+  color: var(--global-theme-color);
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.research-column p {
+  font-size: 0.94rem;
+  line-height: 1.75;
+}
+
+.research-column a {
+  color: var(--global-theme-color);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.opinion-research-archive {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+@media (max-width: 767px) {
+  .home-hero h2 br {
+    display: none;
+  }
+  .research-columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .research-column + .research-column {
+    border-top: 1px solid var(--global-divider-color);
+    border-left: none;
+    padding-top: 1rem;
+    padding-left: 0;
+  }
+}
+
 /*# sourceMappingURL=main.css.map */
