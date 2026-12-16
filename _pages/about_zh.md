@@ -12,10 +12,10 @@ selected_papers: true
 social: true
 ---
 <section class="home-hero" aria-labelledby="home-slogan">
-  <h2 id="home-slogan">我研究机器如何<em>获取</em>、<em>发现</em>与<em>验证</em>知识。</h2>
+  <h2 id="home-slogan">我研究机器如何<em>发明算法</em>。</h2>
   <div class="home-hero-copy">
-    <p>机器可以复制一张电路版图。制造工艺改变时，它应该保留什么？机器也可以写出一种优化算法。我们如何判断这个想法是否新颖，又怎样证明它确实有效？</p>
-    <p>我通过模拟电路设计与数学优化探索这些问题。如今，我研究人工智能如何发现优化算法，以及如何以形式化证明验证其保证。</p>
+    <p>过去，我设计算法，让机器设计电路。</p>
+    <p>现在，我研究如何让机器设计算法，并为自己的发现给出数学证明。</p>
   </div>
 </section>
 
