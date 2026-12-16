@@ -463,6 +463,11 @@ footer.sticky-bottom {
   font-weight: 400;
 }
 
+.home-hero h2 strong {
+  color: var(--global-theme-color);
+  font-weight: 700;
+}
+
 .home-hero-copy {
   max-width: 760px;
   color: var(--global-text-color);

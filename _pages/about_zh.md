@@ -12,7 +12,7 @@ selected_papers: true
 social: true
 ---
 <section class="home-hero" aria-labelledby="home-slogan">
-  <h2 id="home-slogan">我研究机器如何<em>获取</em>、<em>发现</em>与<em>验证</em>知识。</h2>
+  <h2 id="home-slogan">我研究机器如何<strong>获取</strong>、<strong>发现</strong>与<strong>验证</strong>知识。</h2>
   <div class="home-hero-copy">
     <p>我的研究涉及数学优化、人工智能与集成电路设计，关注机器如何从经验中提炼规律，如何通过搜索发现新的算法，以及如何借助数学推理验证这些发现。</p>
   </div>
